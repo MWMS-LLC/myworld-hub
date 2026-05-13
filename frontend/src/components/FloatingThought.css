@@ -266,19 +266,15 @@
   font-weight: 400 !important;
 }
 
-/* Keep copy over the narrower (½-width) desktop cloud; font size unchanged. */
+/*
+  Desktop caption size lives in CSS (not inline vw) so it stays continuous across all
+  wide viewports. Previously a (768px–1366px) media query used a readable clamp with
+  !important while >1366px fell back to a tiny inline clamp (~11px max), so fullscreen
+  looked smaller than a slightly narrower window.
+*/
 .floating-thought:not(.floating-thought--mobile) .floating-thought__line {
   width: 50%;
   max-width: min(32em, 52%);
   font-style: italic !important;
-}
-
-/*
-  iPad / small laptop: desktop layout but readable caption — between the tiny default
-  desktop clamp and full phone sizing.
-*/
-@media (min-width: 768px) and (max-width: 1366px) {
-  .floating-thought:not(.floating-thought--mobile) .floating-thought__line {
-    font-size: clamp(12px, calc(13px + 0.28vw), 17px) !important;
-  }
+  font-size: clamp(12px, calc(11px + 0.24vw), 17px);
 }

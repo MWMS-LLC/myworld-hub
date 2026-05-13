@@ -14,9 +14,8 @@ const POPULATION_LINKS = [
     shortLabel: 'Teen',
     subtitle: 'school, friends, feelings',
     href: 'https://teen.myworldmysay.com',
-    glow: '0 0 10px rgba(77, 212, 232, 0.45), 0 0 22px rgba(77, 212, 232, 0.16)',
-    border: 'rgba(140, 230, 255, 0.65)',
-    fill: 'radial-gradient(circle at 35% 30%, rgba(120, 230, 255, 0.55), rgba(40, 100, 160, 0.45) 60%, rgba(20, 40, 90, 0.5))',
+    border: 'rgba(0, 245, 220, 0.95)',
+    fill: 'transparent',
     icon: '○'
   },
   {
@@ -25,9 +24,8 @@ const POPULATION_LINKS = [
     shortLabel: 'Youth',
     subtitle: 'work, love, direction',
     href: 'https://youth.myworldmysay.com',
-    glow: '0 0 10px rgba(110, 207, 142, 0.45), 0 0 22px rgba(110, 207, 142, 0.16)',
-    border: 'rgba(160, 235, 180, 0.6)',
-    fill: 'radial-gradient(circle at 35% 30%, rgba(140, 230, 170, 0.5), rgba(50, 120, 80, 0.45) 58%, rgba(15, 50, 40, 0.55))',
+    border: 'rgba(52, 255, 110, 0.95)',
+    fill: 'transparent',
     icon: '⌒'
   },
   {
@@ -36,9 +34,8 @@ const POPULATION_LINKS = [
     shortLabel: 'Parents',
     subtitle: 'listening, support, growth',
     href: 'https://parents.myworldmysay.com',
-    glow: '0 0 10px rgba(232, 139, 184, 0.45), 0 0 22px rgba(232, 139, 184, 0.15)',
-    border: 'rgba(255, 180, 210, 0.55)',
-    fill: 'radial-gradient(circle at 35% 30%, rgba(240, 160, 200, 0.5), rgba(120, 60, 100, 0.45) 58%, rgba(40, 20, 50, 0.55))',
+    border: 'rgba(255, 52, 72, 0.94)',
+    fill: 'transparent',
     icon: '♡'
   },
   {
@@ -47,9 +44,8 @@ const POPULATION_LINKS = [
     shortLabel: 'School',
     subtitle: 'environment, belonging, care',
     href: 'https://schools.myworldmysay.com',
-    glow: '0 0 10px rgba(91, 156, 240, 0.45), 0 0 22px rgba(91, 156, 240, 0.16)',
-    border: 'rgba(160, 200, 255, 0.6)',
-    fill: 'radial-gradient(circle at 35% 30%, rgba(140, 190, 255, 0.55), rgba(50, 90, 160, 0.48) 58%, rgba(20, 35, 80, 0.55))',
+    border: 'rgba(129, 140, 248, 0.95)',
+    fill: 'transparent',
     icon: '▾'
   },
   {
@@ -58,9 +54,8 @@ const POPULATION_LINKS = [
     shortLabel: '中文',
     subtitle: '中文家长',
     href: 'https://parents-cn.myworldmysay.com/',
-    glow: '0 0 11px rgba(240, 192, 96, 0.48), 0 0 24px rgba(240, 192, 96, 0.18)',
-    border: 'rgba(255, 220, 160, 0.65)',
-    fill: 'radial-gradient(circle at 35% 30%, rgba(255, 210, 140, 0.55), rgba(160, 100, 40, 0.45) 58%, rgba(50, 35, 15, 0.55))',
+    border: 'rgba(255, 210, 0, 0.95)',
+    fill: 'transparent',
     icon: '◎'
   }
 ]
@@ -658,7 +653,7 @@ const Landing = () => {
                     style={{
                       ...styles.constellationOrb,
                       ...pos,
-                      boxShadow: pop.glow,
+                      boxShadow: 'none',
                       borderColor: pop.border,
                       background: pop.fill
                     }}
@@ -674,7 +669,7 @@ const Landing = () => {
           </div>
 
           <div style={styles.leftPollCallout} className="landing-poll-callout">
-            <p style={styles.leftPollCalloutTitle}>Questions, Voices, Connection</p>
+            <p style={styles.leftPollCalloutTitle}>Questions that connect us.</p>
             <p style={styles.leftPollCalloutSubtitle}>All are anonymous polls. You&apos;ll see how others feel too.</p>
           </div>
 
@@ -884,7 +879,8 @@ const styles = {
     padding: '10px 12px',
     borderRadius: '12px',
     backgroundColor: 'rgba(5, 10, 22, 0.72)',
-    border: '1px solid rgba(255, 255, 255, 0.08)'
+    border: '1px solid rgba(255, 255, 255, 0.08)',
+    textAlign: 'center'
   },
 
   leftPollCalloutTitle: {
@@ -892,14 +888,17 @@ const styles = {
     fontWeight: '700',
     color: '#f0a060',
     textShadow: '0 0 24px rgba(240, 160, 96, 0.45)',
-    marginBottom: '8px',
-    letterSpacing: '0.02em'
+    margin: '0 0 8px 0',
+    letterSpacing: '0.02em',
+    textAlign: 'center'
   },
 
   leftPollCalloutSubtitle: {
     fontSize: '13px',
     lineHeight: 1.5,
-    color: 'rgba(235, 242, 255, 0.82)'
+    margin: 0,
+    textAlign: 'center',
+    color: 'rgba(110, 215, 225, 0.95)'
   },
 
   rightColumnTop: {
@@ -1132,7 +1131,8 @@ const styles = {
     width: '58px',
     height: '58px',
     borderRadius: '50%',
-    border: '2px solid',
+    borderWidth: '2px',
+    borderStyle: 'solid',
     display: 'flex',
     flexDirection: 'column',
     alignItems: 'center',

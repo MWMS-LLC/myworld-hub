@@ -108,11 +108,13 @@ export function FloatingThought({
           </div>
           <p
             className="floating-thought__line"
-            style={{
-              fontSize: isMobile
-                ? `clamp(14px, calc(${textSizePx}px + 0.55vw), 20px)`
-                : `clamp(9px, calc(${Math.max(10, textSizePx - 4)}px + 0.1vw), ${Math.max(11, textSizePx - 2)}px)`
-            }}
+            style={
+              isMobile
+                ? {
+                    fontSize: `clamp(14px, calc(${textSizePx}px + 0.55vw), 20px)`
+                  }
+                : undefined
+            }
           >
             <em className="floating-thought__line-inner" style={{ fontStyle: 'italic', fontWeight: 400 }}>
               {questionText}
