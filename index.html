@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My World My Say - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hamburger Menu -->
+    <div class="hamburger-container">
+        <button class="hamburger-button" id="hamburger" aria-label="Open menu">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+        </button>
+        
+        <!-- Dropdown Menu -->
+        <div class="dropdown-menu" id="menuOverlay">
+            <div class="menu-content">
+                <div class="menu-close" id="menuClose">&times;</div>
+                <ul class="menu-items">
+                    <li><a href="/before-you-begin" class="menu-item-before-begin">Before You Begin</a></li>
+                    <li><a href="/" class="menu-item">Pick a Topic</a></li>
+                    <li><a href="/soundtrack" class="menu-item">MyWorld Soundtrack 🎧</a></li>
+                    <li><a href="/faq" class="menu-item">About/FAQ</a></li>
+                    <li><a href="/help" class="menu-item">Help/Resources</a></li>
+                    <li><a href="/privacy" class="menu-item">Privacy</a></li>
+                    <li><a href="/contact" class="menu-item">Contact</a></li>
+                    <li><a href="/too-old" class="menu-item">Too Old</a></li>
+                    <li><a href="/too-young" class="menu-item">Too Young</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="title-section">
+            <div class="logo-container">
+                <div class="logo-text">My World My Say</div>
+                <div class="logo-glow"></div>
+            </div>
+            
+            <div class="tagline-container">
+                <div class="main-tagline">Your voice matters.</div>
+                <div class="subtitle">Pick a topic. Click. See what others feel too, anonymously.</div>
+            </div>
+        </div>
+
+        <!-- Button Container -->
+        <div class="button-container">
+            <a href="https://teen.myworldmysay.com" class="btn btn-primary">Teen Polls</a>
+            <a href="https://youth.myworldmysay.com" class="btn btn-primary">Young Adult Polls</a>
+            <a href="https://parents.myworldmysay.com" class="btn btn-primary">Parent Polls</a>
+            <a href="https://schools.myworldmysay.com" class="btn btn-primary">School Polls</a>
+            <a href="https://cqgym.com" class="btn btn-secondary">CQ Gym</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
