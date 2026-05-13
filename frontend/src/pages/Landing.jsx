@@ -608,7 +608,6 @@ const Landing = () => {
                               width={moodPreset.widthDesktop}
                               desktopWideCloudSlot
                               textSizePx={Math.max(12, moodPreset.textSize - 1)}
-                              textShadow={moodPreset.textShadow}
                               particleOpacity={moodPreset.particleOpacity}
                               anchorShiftX={system === 'left' ? '-2.1rem' : '-0.9rem'}
                             />
@@ -763,7 +762,6 @@ const Landing = () => {
                 anchorBottom="-72px"
                 width={moodPreset.widthMobile}
                 textSizePx={moodPreset.textSize}
-                textShadow={moodPreset.textShadow}
                 particleOpacity={moodPreset.particleOpacity}
               />
             ))}

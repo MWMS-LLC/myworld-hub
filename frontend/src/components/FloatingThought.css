@@ -55,6 +55,7 @@
   display: block;
   max-width: 100%;
   padding: 0 clamp(4px, 1.2vw, 14px);
+  font-style: normal;
 }
 
 .floating-thought {
@@ -219,10 +220,9 @@
   padding: 0 0.35rem;
   box-sizing: border-box;
   text-align: center;
-  line-height: 1.38;
-  font-weight: 500;
-  letter-spacing: 0.03em;
-  color: rgba(252, 253, 255, 0.96);
+  line-height: 1.42;
+  font-weight: normal;
+  color: inherit;
   pointer-events: none;
   border: none;
   border-radius: 0;
@@ -233,8 +233,52 @@
   transition: none;
 }
 
+/* True italic only (no oblique override). High specificity + transition:none beats global `* { transition: all }`. */
+.floating-thought-anchor em.floating-thought__line-inner {
+  display: inline;
+  font-family: 'Nunito', Georgia, 'Times New Roman', serif !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.045em;
+  color: rgba(240, 246, 255, 0.88);
+  text-shadow:
+    0 0 20px rgba(170, 215, 255, 0.2),
+    0 0 42px rgba(130, 190, 255, 0.08),
+    0 1px 3px rgba(0, 8, 24, 0.45);
+  transition: none !important;
+  font-synthesis: weight style;
+}
+
+.floating-thought-anchor .floating-thought--mobile em.floating-thought__line-inner {
+  display: inline-block;
+}
+
+/* Desktop: caption sits in a transformed/animated subtree; italic on `p` + `em`
+   so copy slants even if a browser quirk drops one declaration. */
+.floating-thought--mobile .floating-thought__line {
+  font-style: normal;
+}
+
+.floating-thought-anchor .floating-thought:not(.floating-thought--mobile) em.floating-thought__line-inner {
+  display: inline-block;
+  font-family: 'Nunito', Georgia, 'Times New Roman', serif !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+}
+
 /* Keep copy over the narrower (½-width) desktop cloud; font size unchanged. */
 .floating-thought:not(.floating-thought--mobile) .floating-thought__line {
   width: 50%;
   max-width: min(32em, 52%);
+  font-style: italic !important;
+}
+
+/*
+  iPad / small laptop: desktop layout but readable caption — between the tiny default
+  desktop clamp and full phone sizing.
+*/
+@media (min-width: 768px) and (max-width: 1366px) {
+  .floating-thought:not(.floating-thought--mobile) .floating-thought__line {
+    font-size: clamp(12px, calc(13px + 0.28vw), 17px) !important;
+  }
 }

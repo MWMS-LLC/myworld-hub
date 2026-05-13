@@ -21,7 +21,6 @@ export function FloatingThought({
   anchorBottom,
   width,
   textSizePx,
-  textShadow,
   particleOpacity,
   /** Added to `translateX(calc(-50% + …))` on the anchor (e.g. `-1in` to shift the whole cloud left). */
   anchorShiftX,
@@ -110,13 +109,14 @@ export function FloatingThought({
           <p
             className="floating-thought__line"
             style={{
-              textShadow: [textShadow, '0 2px 8px rgba(0, 0, 0, 0.52)'].filter(Boolean).join(', '),
               fontSize: isMobile
-                ? `clamp(12px, calc(${textSizePx}px + 0.22vw), ${textSizePx + 3}px)`
-                : `clamp(10px, calc(${textSizePx}px + 0.1vw), ${textSizePx + 2}px)`
+                ? `clamp(14px, calc(${textSizePx}px + 0.55vw), 20px)`
+                : `clamp(9px, calc(${Math.max(10, textSizePx - 4)}px + 0.1vw), ${Math.max(11, textSizePx - 2)}px)`
             }}
           >
-            {questionText}
+            <em className="floating-thought__line-inner" style={{ fontStyle: 'italic', fontWeight: 400 }}>
+              {questionText}
+            </em>
           </p>
         </div>
       </div>
