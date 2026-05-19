@@ -1,5 +1,4 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import HamburgerMenu from '../components/HamburgerMenu.jsx'
 import Footer, { FOOTER_HQ_LINE } from '../components/Footer.jsx'
 import { FloatingThought } from '../components/FloatingThought.jsx'
 import floatingQuestionsCsv from '../data/FloatingQuestions.csv?raw'
@@ -562,8 +561,6 @@ const Landing = () => {
 
   return (
     <div className="landing-root" style={styles.container}>
-      <HamburgerMenu />
-
       {!isMobile ? (
         <div className="landing-desktop-grid" style={styles.desktopGrid}>
           <div style={styles.leftColumn}>
@@ -657,7 +654,7 @@ const Landing = () => {
                       borderColor: pop.border,
                       background: pop.fill
                     }}
-                    className="btn-hover landing-orb"
+                    className={`btn-hover landing-orb${i === 0 ? ' landing-orb--top' : ''}`}
                     title={pop.label}
                   >
                     <span style={styles.orbIcon}>{pop.icon}</span>

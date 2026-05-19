@@ -1,6 +1,7 @@
 import React from 'react'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { AudioProvider } from './contexts/AudioContext.jsx'
+import HamburgerMenu from './components/HamburgerMenu.jsx'
 import Landing from './pages/Landing.jsx'
 import Category from './pages/Category.jsx'
 import Block from './pages/Block.jsx'
@@ -19,6 +20,7 @@ function App() {
     <AudioProvider>
       <Router>
         <div className="App">
+          <HamburgerMenu />
           <Routes>
             <Route path="/" element={<Landing />} />
             <Route path="/category/:categoryId" element={<Category />} />

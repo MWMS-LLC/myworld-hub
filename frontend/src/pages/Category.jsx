@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react'
 import { useParams, useNavigate, useLocation } from 'react-router-dom'
 import { fetchBlocks } from '../services/apiService';
-import HamburgerMenu from '../components/HamburgerMenu'
 import Footer from '../components/Footer.jsx'
 import { useAudio } from '../contexts/AudioContext.jsx'
 
@@ -93,8 +92,6 @@ const Category = () => {
 
   return (
     <div style={styles.container}>
-      {/* Hamburger Menu */}
-      <HamburgerMenu />
       
       {/* Header Section */}
       <div style={styles.headerSection}>

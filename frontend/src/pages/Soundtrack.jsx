@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { useNavigate, useSearchParams, useLocation } from 'react-router-dom'
 import { useAudio } from '../contexts/AudioContext.jsx'
-import HamburgerMenu from '../components/HamburgerMenu.jsx'
 import Footer from '../components/Footer.jsx'
 import SoundtrackService from '../services/soundtrackService.js'
 
@@ -160,8 +159,6 @@ const Soundtrack = () => {
       
 
       
-      {/* Hamburger Menu */}
-      <HamburgerMenu />
       
       {/* Header Section */}
       <div style={styles.headerSection}>

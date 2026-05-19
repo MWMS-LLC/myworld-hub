@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { fetchQuestions, fetchBlocks } from '../services/apiService';
 import Question from '../components/Question'
-import HamburgerMenu from '../components/HamburgerMenu'
 import Footer from '../components/Footer.jsx'
 import SoundtrackService from '../services/soundtrackService'
 
@@ -171,8 +170,6 @@ const Block = () => {
 
   return (
     <div style={styles.container}>
-      <HamburgerMenu />
-
       <div style={styles.headerSection}>
         <div style={styles.backButton} onClick={handleBackToBlocks}>
           ← Back to Blocks

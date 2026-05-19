@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import HamburgerMenu from '../components/HamburgerMenu.jsx'
 import Footer from '../components/Footer.jsx'
 
 const FAQ = () => {
@@ -53,8 +52,6 @@ const FAQ = () => {
 
   return (
     <div style={styles.container}>
-      {/* Hamburger Menu */}
-      <HamburgerMenu />
       
       {/* Header Section */}
       <div style={styles.headerSection}>

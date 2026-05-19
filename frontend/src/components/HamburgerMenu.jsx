@@ -41,13 +41,24 @@ const HamburgerMenu = () => {
 
   return (
     <div style={styles.container}>
+      <button
+        style={styles.iconButton}
+        onClick={() => handleNavigate('/')}
+        aria-label="Go to home"
+      >
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={styles.icon}>
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          <polyline points="9 22 9 12 15 12 15 22" />
+        </svg>
+      </button>
+
       {/* Hamburger Icon */}
       <button
-        style={styles.hamburgerButton}
+        style={styles.iconButton}
         onClick={() => setOpen((prev) => !prev)}
         aria-label="Open menu"
       >
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={styles.hamburgerIcon}>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={styles.icon}>
           <line x1="3" y1="6" x2="21" y2="6" />
           <line x1="3" y1="12" x2="21" y2="12" />
           <line x1="3" y1="18" x2="21" y2="18" />
@@ -117,10 +128,13 @@ const styles = {
     position: 'fixed',
     top: '16px',
     right: '16px',
-    zIndex: 50
+    zIndex: 10001,
+    display: 'flex',
+    alignItems: 'center',
+    gap: '8px'
   },
-  
-  hamburgerButton: {
+
+  iconButton: {
     width: '48px',
     height: '48px',
     display: 'flex',
@@ -133,8 +147,8 @@ const styles = {
     transition: 'all 0.2s ease',
     boxShadow: '0 4px 12px rgba(0, 0, 0, 0.3)'
   },
-  
-  hamburgerIcon: {
+
+  icon: {
     color: 'white'
   },
   
@@ -154,7 +168,7 @@ const styles = {
     flexDirection: 'column',
     gap: '10px',
     border: '1px solid rgba(255, 255, 255, 0.15)',
-    zIndex: 50
+    zIndex: 10001
   },
   
   menuItem: {

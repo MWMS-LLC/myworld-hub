@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { fetchCategories } from '../services/apiService'
-import HamburgerMenu from '../components/HamburgerMenu'
 import Footer from '../components/Footer.jsx'
 
 const Summary = () => {
@@ -134,8 +133,6 @@ const Summary = () => {
 
   return (
     <div style={styles.container}>
-      <HamburgerMenu />
-
       <div style={styles.contentWrapper}>
         <div style={styles.headerSection}>
           <div style={styles.sparkleIcon}>✨</div>

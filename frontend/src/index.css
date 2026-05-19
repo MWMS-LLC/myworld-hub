@@ -119,6 +119,15 @@ code {
   box-shadow: none !important;
 }
 
+/* Top (Teen) orb is centered with translateX(-50%); preserve that on press/hover. */
+.btn-hover.landing-orb--top:hover {
+  transform: translate(-50%, -3px) scale(1.03) !important;
+}
+
+.btn-hover.landing-orb--top:active {
+  transform: translate(-50%, -1px) scale(0.98) !important;
+}
+
 /* Block hover effects */
 .block-hover:hover {
   transform: translateY(-3px) scale(1.02) !important;
